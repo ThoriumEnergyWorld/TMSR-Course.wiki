@@ -1,4 +1,2 @@
-# TMSR-Course wiki
-
-## TODO
+### TODO
 - [ ] Decide on how to use this, if at all.
